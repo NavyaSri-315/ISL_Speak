@@ -144,19 +144,6 @@ This project demonstrates how Artificial Intelligence and Computer Vision can be
 
 ---
 
-## 👥 Team
-
-**CODE SPARKS SSN**
-
-- **Panigrahi Navya Sri** – Project Lead & UI/UX
-- **Redrouthu Sahithi** – AI/ML Development
-- **Nalamati Samhitha** – System Integration & Testing
-
-**Institution:**  
-Prasad V. Potluri Siddhartha Institute of Technology
-
----
-
 ## ⭐ Acknowledgements
 
 - MediaPipe
